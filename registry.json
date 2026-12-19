@@ -1,0 +1,11 @@
+{
+    "schemaVersion":  1,
+    "app":  "generic",
+    "name":  "function-blocks",
+    "generatedAt":  "2026-12-19T08:29:47Z",
+    "version":  "1.0.0",
+    "baseUrl":  "https://gcore.jsdelivr.net/gh/caili888/Myapp@main/",
+    "blocks":  [
+
+               ]
+}
