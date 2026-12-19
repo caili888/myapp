@@ -6,7 +6,6 @@
 
 - 主索引（jsDelivr）：`https://cdn.jsdelivr.net/gh/caili888/myapp@main/registry.json`
 - 备用索引（GitHub Raw）：`https://raw.githubusercontent.com/caili888/myapp/main/registry.json`
-- 备用 CDN：`https://gcore.jsdelivr.net/gh/caili888/myapp@main/registry.json`
 - 单块 URL 模板：`https://cdn.jsdelivr.net/gh/caili888/myapp@main/blocks/<block-id>/block.json`
 - 图标 URL 模板：`https://cdn.jsdelivr.net/gh/caili888/myapp@main/blocks/<block-id>/icon.svg`
 
